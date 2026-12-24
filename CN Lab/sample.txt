@@ -1,2 +1,0 @@
-Hello,this is a TCP file transfer experiment.
-This file is being transferred from client to server.
